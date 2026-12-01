@@ -40,7 +40,7 @@ export function Package() {
     <section id="package" className="section bg-paper">
       <div className="container-x grid items-center gap-12 md:grid-cols-2">
         <Reveal className="relative">
-          <Photo alt="Salon treatment photo" label="services.jpg" className="aspect-[4/5] w-full max-w-sm" tone={1} />
+          <Photo name="services" alt="Salon treatment in progress" className="aspect-[4/5] w-full max-w-sm" tone={1} />
           <div className="absolute -bottom-6 right-0 w-[56%]"><LaptopMockup i={0} /></div>
         </Reveal>
         <Reveal delay={0.1}>
@@ -62,7 +62,7 @@ export function Pricing() {
       <div className="container-x">
         <Reveal><Head eyebrow="Pricing" center>One package. One price.</Head></Reveal>
         <Reveal delay={0.1} className="mx-auto mt-12 grid max-w-4xl items-stretch bg-white shadow-[0_20px_60px_-25px_rgba(0,0,0,.25)] md:grid-cols-[1fr_1.1fr]">
-          <Photo alt="Beauty treatment photo" label="package.jpg" className="min-h-64" tone={3} />
+          <Photo name="package" alt="Beauty treatment close-up" className="min-h-64" tone={3} />
           <div className="p-8 md:p-10">
             <p className="eyebrow">Services</p>
             <h3 className="mt-2 text-3xl">Complete Salon Website</h3>
@@ -130,7 +130,7 @@ export function Testimonials() {
         <div className="mt-10 grid gap-8 md:grid-cols-2">
           {[1, 2].map((n) => (
             <div key={n} className="grid grid-cols-[140px_1fr] items-end gap-5">
-              <Photo alt="Customer" label="client.jpg" className="aspect-[3/4]" tone={n} />
+              <Photo name={`client${n}`} alt="Salon customer" className="aspect-[3/4]" tone={n} />
               <div><span className="font-serif text-5xl leading-none text-accent">&ldquo;</span><p className="text-sm">TODO: real client testimonial</p><p className="mt-3 font-serif text-lg font-semibold">TODO Name, Salon</p></div>
             </div>
           ))}

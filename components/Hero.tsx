@@ -36,7 +36,7 @@ export function Hero() {
 
         <Reveal delay={0.15} className="relative">
           <div className="relative mx-auto max-w-md">
-            <Photo alt="Salon client smiling, hero photo" label="hero.jpg (portrait of a woman, soft light)" className="aspect-[1/1] w-full md:aspect-[5/6]" tone={0} />
+            <Photo name="hero" alt="Smiling woman at a beauty salon" className="aspect-[1/1] w-full md:aspect-[5/6]" tone={0} />
             <div className="absolute -bottom-8 -left-4 w-[120px] sm:-left-14 sm:w-[150px]"><PhoneMockup i={0} className="!w-full !rounded-[1.4rem] !border-4" /></div>
             <div className="absolute -right-2 bottom-10 flex h-32 w-32 flex-col items-center justify-center rounded-full bg-white text-center shadow-xl sm:-right-6 sm:h-36 sm:w-36">
               <span className="eyebrow !text-[9px]">Complete website</span>
