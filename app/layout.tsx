@@ -1,9 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource-variable/cormorant-garamond";
-import "@fontsource-variable/dm-sans";
+import "@fontsource-variable/playfair-display";
+import "@fontsource-variable/mulish";
 import "./globals.css";
 import { config } from "@/lib/config";
-
 
 const title = `Salon Website for Beauty Parlors & Ladies' Salons | ${config.price} | ${config.brand}`;
 const description = `A complete, mobile-friendly website for your beauty parlor or female salon, ready in ${config.deliveryTime}. One flat price, free 30-minute call.`;
@@ -15,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: { title, description, type: "website", url: config.siteUrl },
   twitter: { card: "summary_large_image", title, description },
 };
-export const viewport: Viewport = { themeColor: "#fff8f5", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#f4f3f1", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
